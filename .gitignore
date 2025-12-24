@@ -1,0 +1,32 @@
+# ========== FRONTEND (dppkbpppa_frontend) ==========
+dppkbpppa_frontend/node_modules/
+dppkbpppa_frontend/.env
+dppkbpppa_frontend/.env.local
+dppkbpppa_frontend/.env.production
+dppkbpppa_frontend/dist/
+dppkbpppa_frontend/build/
+dppkbpppa_frontend/.next/
+dppkbpppa_frontend/out/
+dppkbpppa_frontend/.expo/
+
+# ========== BACKEND (dppkbpppa_api) ==========
+dppkbpppa_api/vendor/
+dppkbpppa_api/.env
+dppkbpppa_api/storage/framework/cache/
+dppkbpppa_api/storage/framework/sessions/
+dppkbpppa_api/storage/framework/views/
+dppkbpppa_api/node_modules/
+dppkbpppa_api/composer.lock
+dppkbpppa_api/package-lock.json
+
+# ========== UMUM ==========
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.swp
+*.swo
+*.pid
+*.seed
+*.pid.lock

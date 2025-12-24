@@ -1,0 +1,25 @@
+# Auto detect text files
+* text=auto
+
+# Frontend files (TypeScript/React)
+dppkbpppa_frontend/**/*.js text eol=lf
+dppkbpppa_frontend/**/*.jsx text eol=lf
+dppkbpppa_frontend/**/*.ts text eol=lf
+dppkbpppa_frontend/**/*.tsx text eol=lf
+dppkbpppa_frontend/**/*.json text eol=lf
+dppkbpppa_frontend/**/*.css text eol=lf
+dppkbpppa_frontend/**/*.html text eol=lf
+
+# Backend files (PHP/Laravel)
+dppkbpppa_api/**/*.php text eol=lf
+dppkbpppa_api/**/*.json text eol=lf
+dppkbpppa_api/**/*.xml text eol=lf
+
+# Binary files (jangan ubah)
+*.jpg binary
+*.png binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.doc binary
+*.docx binary

@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "dppkbpppa_frontend",
+    "slug": "dppkbpppa_frontend",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Aplikasi membutuhkan akses ke galeri foto untuk mengupload bukti pengaduan.",
+        "NSCameraUsageDescription": "Aplikasi membutuhkan akses kamera untuk mengambil foto bukti pengaduan.",
+        "NSPhotoLibraryAddUsageDescription": "Aplikasi membutuhkan izin untuk menyimpan foto ke galeri.",
+        "NSMicrophoneUsageDescription": "Aplikasi membutuhkan akses ke mikrofon ketika mengambil video (opsional)."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_MEDIA_LOCATION"
+      ],
+      "package": "com.yourcompany.dppkbpppa"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Aplikasi membutuhkan akses ke galeri foto untuk mengupload bukti pengaduan.",
+          "cameraPermission": "Aplikasi membutuhkan akses kamera untuk mengambil foto bukti pengaduan."
+        }
+      ]
+    ]
+  }
+}
